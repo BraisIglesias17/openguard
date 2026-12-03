@@ -1,0 +1,4 @@
+psutil>=5.9
+watchdog>=3.0
+PySide6-Essentials>=6.5   # interfaz gráfica (opcional para el modo CLI)
+yara-python>=4.3          # motor YARA (opcional, recomendado)

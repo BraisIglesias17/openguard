@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openguard"
+version = "1.0.0"
+description = "Antivirus y monitor de seguridad libre y gratuito para Linux y Windows"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+dependencies = ["psutil>=5.9", "watchdog>=3.0"]
+
+[project.optional-dependencies]
+gui = ["PySide6-Essentials>=6.5"]
+yara = ["yara-python>=4.3"]
+all = ["PySide6-Essentials>=6.5", "yara-python>=4.3"]
+dev = ["pytest"]
+
+[project.scripts]
+openguard = "openguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["openguard*"]
+
+[tool.setuptools.package-data]
+openguard = ["rules/*.yar"]
