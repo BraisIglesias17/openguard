@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Antivirus y monitor de seguridad libre y gratuito para Linux y Windows"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "GPL-3.0-or-later" }
+license = { text = "MIT" }
 dependencies = ["psutil>=5.9", "watchdog>=3.0"]
 
 [project.optional-dependencies]
